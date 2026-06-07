@@ -1,0 +1,3 @@
+node_modules/\n.next/\n.env\n.env.local\ndist/\nbuild/\nout/
+node_modules/
+.next/
