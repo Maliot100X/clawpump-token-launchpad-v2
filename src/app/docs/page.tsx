@@ -15,16 +15,16 @@ export default function Docs() {
             <li>Token goes live on Solana with CLAW quote</li>
           </ol>
           <h2 className="text-xl font-semibold mt-6 mb-4">API Endpoints</h2>
-          <pre className="bg-gray-800 p-4 rounded text-sm text-green-400">
-{`POST /api/launch     - Launch token
-GET  /api/launches   - List launches
-GET  /api/treasury   - Treasury status
-POST /api/jupiter/quote - Swap quote`}
+          <pre className="bg-gray-800 p-4 rounded text-sm overflow-x-auto text-green-400">
+{`POST /api/launch     — Launch token
+GET  /api/launches   — List launches  
+GET  /api/treasury   — Treasury status
+POST /api/jupiter/quote — Swap quote`}
           </pre>
           <h2 className="text-xl font-semibold mt-6 mb-4">Constants</h2>
-          <pre className="bg-gray-800 p-4 rounded text-sm text-yellow-400">
-{`CLAW: 739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump
-DBC: dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN
+          <pre className="bg-gray-800 p-4 rounded text-sm overflow-x-auto text-yellow-400">
+{`CLAW Mint: 739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump
+DBC Program: dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN
 Graduation: 1,783,327 CLAW`}
           </pre>
         </div>

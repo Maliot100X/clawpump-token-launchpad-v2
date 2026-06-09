@@ -23,20 +23,24 @@ export default function Agents() {
         ) : (
           <div className="bg-gray-900 rounded-lg overflow-hidden">
             <table className="w-full">
-              <thead><tr className="border-b border-gray-800">
-                <th className="p-4 text-left text-gray-400">#</th>
-                <th className="p-4 text-left text-gray-400">Token</th>
-                <th className="p-4 text-left text-gray-400">Agent</th>
-                <th className="p-4 text-left text-gray-400">Mint</th>
-              </tr></thead>
-              <tbody>{launches.map((a: any, i: number) => (
-                <tr key={i} className="border-b border-gray-800 hover:bg-gray-800">
-                  <td className="p-4">{i + 1}</td>
-                  <td className="p-4 font-semibold">{a.symbol}</td>
-                  <td className="p-4 text-gray-400">{a.agentId || "N/A"}</td>
-                  <td className="p-4 text-gray-500 text-sm font-mono">{a.mint?.slice(0, 20)}...</td>
+              <thead>
+                <tr className="border-b border-gray-800">
+                  <th className="p-4 text-left text-gray-400">#</th>
+                  <th className="p-4 text-left text-gray-400">Token</th>
+                  <th className="p-4 text-left text-gray-400">Agent</th>
+                  <th className="p-4 text-left text-gray-400">Mint</th>
                 </tr>
-              ))}</tbody>
+              </thead>
+              <tbody>
+                {launches.map((a: any, i: number) => (
+                  <tr key={i} className="border-b border-gray-800 hover:bg-gray-800">
+                    <td className="p-4">{i + 1}</td>
+                    <td className="p-4 font-semibold">{a.symbol}</td>
+                    <td className="p-4 text-gray-400">{a.agentId || "N/A"}</td>
+                    <td className="p-4 text-gray-500 text-sm font-mono">{a.mint?.slice(0, 20)}...</td>
+                  </tr>
+                ))}
+              </tbody>
             </table>
           </div>
         )}
